@@ -3,7 +3,9 @@
     <img src="./assets/banner.svg" width="100%" alt="Igor Carlos Dias — Analista de Sistemas MES & Desenvolvedor Back-End" />
   </a>
 
-  <br />
+  <p align="center">
+    <sub><b>Analista de Sistemas MES &amp; Desenvolvedor Back-End</b> • Conectando infraestrutura crítica, dados industriais e engenharia de software.</sub>
+  </p>
 
   <p align="center">
     <a href="https://igor-dias.vercel.app/" target="_blank">
@@ -25,8 +27,8 @@
 Profissional de Tecnologia da Informação com **+5 anos de trajetória** na intersecção entre **infraestrutura crítica, banco de dados, automação industrial e engenharia de software**.
 
 - 💻 **Sistemas & Infraestrutura:** Analista de Sistemas com atuação ampla em infraestrutura de TI, suporte, implantação de sistemas MES e integrações via API.
-- 🗄️ **Dados & Integrações:** Experiência sólida na criação e otimização de queries, índices e *stored procedures* em **SQL Server**, além de integrações bidirecionais com ERPs via **APIs RESTful e Webhooks**.
-- ⚙️ **Automação & Back-End:** Desenvolvimento de soluções e APIs resilientes com **Python (FastAPI / Flask)** e **Node.js (Express)**, orquestração de fluxos em **Node-RED**, scripts **PowerShell** e utilitários nativos em **C# / Win32**.
+- 🗄️ **Dados & Integrações:** Criação e otimização de queries, índices e *stored procedures* em **SQL Server**, além de integrações bidirecionais com ERPs via **APIs RESTful e Webhooks**.
+- ⚙️ **Automação & Back-End:** Desenvolvimento de APIs resilientes com **Python (FastAPI / Flask)** e **Node.js (Express)**, orquestração de fluxos em **Node-RED**, scripts **PowerShell** e utilitários nativos em **C# / Win32**.
 - 🧬 **Visão Interdisciplinar:** Graduado em **Análise e Desenvolvimento de Sistemas (USJT)** com formação prévia em **Ciências Biológicas**, unindo raciocínio investigativo, análise empírica de dados e arquitetura de software.
 - 📋 **Governança & Cultura Ágil:** Vivência consolidada com metodologias **Scrum / Kanban (Jira)** e gestão de serviços baseada nas boas práticas **ITIL**.
 
