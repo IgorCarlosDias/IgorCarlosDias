@@ -66,55 +66,55 @@
   <!-- Segmented Overview Bar -->
   <rect x="28" y="64" width="744" height="12" rx="6" fill="#1e293b"/>
   <g clip-path="url(#barClip)" class="bar-anim">
-    <rect x="28.00" y="64" width="193.79" height="12" fill="#e34c26"/>
-    <rect x="221.79" y="64" width="167.80" height="12" fill="#663399"/>
-    <rect x="389.59" y="64" width="149.89" height="12" fill="#f34b7d"/>
-    <rect x="539.48" y="64" width="138.57" height="12" fill="#f1e05a"/>
-    <rect x="678.05" y="64" width="93.95" height="12" fill="#000080"/>
+    <rect x="28.00" y="64" width="242.34" height="12" fill="#f34b7d"/>
+    <rect x="270.34" y="64" width="163.63" height="12" fill="#e34c26"/>
+    <rect x="433.97" y="64" width="141.69" height="12" fill="#663399"/>
+    <rect x="575.67" y="64" width="117.01" height="12" fill="#f1e05a"/>
+    <rect x="692.67" y="64" width="79.33" height="12" fill="#000080"/>
   </g>
 
-  <!-- HTML: 26.05% -->
+  <!-- C++: 32.57% -->
   <g class="row-1">
-    <circle cx="34" cy="108" r="5" fill="#e34c26" stroke="#38bdf8" stroke-width="1.2" class="dot-pulse"/>
-    <text x="48" y="112" class="lang-name">HTML</text>
+    <circle cx="34" cy="108" r="5" fill="#f34b7d" stroke="#38bdf8" stroke-width="1.2" class="dot-pulse"/>
+    <text x="48" y="112" class="lang-name">C++</text>
     <rect x="150" y="102" width="540" height="10" rx="5" fill="#1e293b"/>
-    <rect x="150" y="102" width="140.65" height="10" rx="5" fill="#38bdf8" class="bar-anim bar-1"/>
-    <text x="772" y="112" text-anchor="end" class="lang-pct">26.05%</text>
+    <rect x="150" y="102" width="175.89" height="10" rx="5" fill="#38bdf8" class="bar-anim bar-1"/>
+    <text x="772" y="112" text-anchor="end" class="lang-pct">32.57%</text>
   </g>
 
-  <!-- CSS: 22.55% -->
+  <!-- HTML: 21.99% -->
   <g class="row-2">
-    <circle cx="34" cy="142" r="5" fill="#663399" class="dot-pulse"/>
-    <text x="48" y="146" class="lang-name">CSS</text>
+    <circle cx="34" cy="142" r="5" fill="#e34c26" class="dot-pulse"/>
+    <text x="48" y="146" class="lang-name">HTML</text>
     <rect x="150" y="136" width="540" height="10" rx="5" fill="#1e293b"/>
-    <rect x="150" y="136" width="121.79" height="10" rx="5" fill="#8b5cf6" class="bar-anim bar-2"/>
-    <text x="772" y="146" text-anchor="end" class="lang-pct">22.55%</text>
+    <rect x="150" y="136" width="118.77" height="10" rx="5" fill="#8b5cf6" class="bar-anim bar-2"/>
+    <text x="772" y="146" text-anchor="end" class="lang-pct">21.99%</text>
   </g>
 
-  <!-- C++: 20.15% -->
+  <!-- CSS: 19.04% -->
   <g class="row-3">
-    <circle cx="34" cy="176" r="5" fill="#f34b7d" class="dot-pulse"/>
-    <text x="48" y="180" class="lang-name">C++</text>
+    <circle cx="34" cy="176" r="5" fill="#663399" class="dot-pulse"/>
+    <text x="48" y="180" class="lang-name">CSS</text>
     <rect x="150" y="170" width="540" height="10" rx="5" fill="#1e293b"/>
-    <rect x="150" y="170" width="108.79" height="10" rx="5" fill="#f97316" class="bar-anim bar-3"/>
-    <text x="772" y="180" text-anchor="end" class="lang-pct">20.15%</text>
+    <rect x="150" y="170" width="102.84" height="10" rx="5" fill="#f97316" class="bar-anim bar-3"/>
+    <text x="772" y="180" text-anchor="end" class="lang-pct">19.04%</text>
   </g>
 
-  <!-- JavaScript: 18.62% -->
+  <!-- JavaScript: 15.73% -->
   <g class="row-4">
     <circle cx="34" cy="210" r="5" fill="#f1e05a" class="dot-pulse"/>
     <text x="48" y="214" class="lang-name">JavaScript</text>
     <rect x="150" y="204" width="540" height="10" rx="5" fill="#1e293b"/>
-    <rect x="150" y="204" width="100.57" height="10" rx="5" fill="#eab308" class="bar-anim bar-4"/>
-    <text x="772" y="214" text-anchor="end" class="lang-pct">18.62%</text>
+    <rect x="150" y="204" width="84.92" height="10" rx="5" fill="#eab308" class="bar-anim bar-4"/>
+    <text x="772" y="214" text-anchor="end" class="lang-pct">15.73%</text>
   </g>
 
-  <!-- Lua: 12.63% -->
+  <!-- Lua: 10.66% -->
   <g class="row-5">
     <circle cx="34" cy="244" r="5" fill="#000080" class="dot-pulse"/>
     <text x="48" y="248" class="lang-name">Lua</text>
     <rect x="150" y="238" width="540" height="10" rx="5" fill="#1e293b"/>
-    <rect x="150" y="238" width="68.19" height="10" rx="5" fill="#3b82f6" class="bar-anim bar-5"/>
-    <text x="772" y="248" text-anchor="end" class="lang-pct">12.63%</text>
+    <rect x="150" y="238" width="57.58" height="10" rx="5" fill="#3b82f6" class="bar-anim bar-5"/>
+    <text x="772" y="248" text-anchor="end" class="lang-pct">10.66%</text>
   </g>
 </svg>
