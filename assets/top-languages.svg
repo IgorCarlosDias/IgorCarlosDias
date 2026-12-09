@@ -66,55 +66,55 @@
   <!-- Segmented Overview Bar -->
   <rect x="28" y="64" width="744" height="12" rx="6" fill="#1e293b"/>
   <g clip-path="url(#barClip)" class="bar-anim">
-    <rect x="28.00" y="64" width="370.14" height="12" fill="#f1e05a"/>
-    <rect x="398.14" y="64" width="220.20" height="12" fill="#7355dd"/>
-    <rect x="618.33" y="64" width="84.89" height="12" fill="#663399"/>
-    <rect x="703.22" y="64" width="40.50" height="12" fill="#f34b7d"/>
-    <rect x="743.73" y="64" width="28.27" height="12" fill="#e34c26"/>
+    <rect x="28.00" y="64" width="367.35" height="12" fill="#f1e05a"/>
+    <rect x="395.35" y="64" width="224.64" height="12" fill="#7355dd"/>
+    <rect x="619.98" y="64" width="84.30" height="12" fill="#663399"/>
+    <rect x="704.29" y="64" width="43.10" height="12" fill="#f34b7d"/>
+    <rect x="747.38" y="64" width="24.62" height="12" fill="#e34c26"/>
   </g>
 
-  <!-- JavaScript: 49.75% -->
+  <!-- JavaScript: 49.37% -->
   <g class="row-1">
     <circle cx="34" cy="108" r="5" fill="#f1e05a" stroke="#38bdf8" stroke-width="1.2" class="dot-pulse"/>
     <text x="48" y="112" class="lang-name">JavaScript</text>
     <rect x="150" y="102" width="540" height="10" rx="5" fill="#1e293b"/>
-    <rect x="150" y="102" width="268.65" height="10" rx="5" fill="#38bdf8" class="bar-anim bar-1"/>
-    <text x="772" y="112" text-anchor="end" class="lang-pct">49.75%</text>
+    <rect x="150" y="102" width="266.62" height="10" rx="5" fill="#38bdf8" class="bar-anim bar-1"/>
+    <text x="772" y="112" text-anchor="end" class="lang-pct">49.37%</text>
   </g>
 
-  <!-- C#: 29.60% -->
+  <!-- C#: 30.19% -->
   <g class="row-2">
     <circle cx="34" cy="142" r="5" fill="#7355dd" class="dot-pulse"/>
     <text x="48" y="146" class="lang-name">C#</text>
     <rect x="150" y="136" width="540" height="10" rx="5" fill="#1e293b"/>
-    <rect x="150" y="136" width="159.82" height="10" rx="5" fill="#8b5cf6" class="bar-anim bar-2"/>
-    <text x="772" y="146" text-anchor="end" class="lang-pct">29.60%</text>
+    <rect x="150" y="136" width="163.04" height="10" rx="5" fill="#8b5cf6" class="bar-anim bar-2"/>
+    <text x="772" y="146" text-anchor="end" class="lang-pct">30.19%</text>
   </g>
 
-  <!-- CSS: 11.41% -->
+  <!-- CSS: 11.33% -->
   <g class="row-3">
     <circle cx="34" cy="176" r="5" fill="#663399" class="dot-pulse"/>
     <text x="48" y="180" class="lang-name">CSS</text>
     <rect x="150" y="170" width="540" height="10" rx="5" fill="#1e293b"/>
-    <rect x="150" y="170" width="61.61" height="10" rx="5" fill="#f97316" class="bar-anim bar-3"/>
-    <text x="772" y="180" text-anchor="end" class="lang-pct">11.41%</text>
+    <rect x="150" y="170" width="61.19" height="10" rx="5" fill="#f97316" class="bar-anim bar-3"/>
+    <text x="772" y="180" text-anchor="end" class="lang-pct">11.33%</text>
   </g>
 
-  <!-- C++: 5.44% -->
+  <!-- C++: 5.79% -->
   <g class="row-4">
     <circle cx="34" cy="210" r="5" fill="#f34b7d" class="dot-pulse"/>
     <text x="48" y="214" class="lang-name">C++</text>
     <rect x="150" y="204" width="540" height="10" rx="5" fill="#1e293b"/>
-    <rect x="150" y="204" width="29.40" height="10" rx="5" fill="#eab308" class="bar-anim bar-4"/>
-    <text x="772" y="214" text-anchor="end" class="lang-pct">5.44%</text>
+    <rect x="150" y="204" width="31.28" height="10" rx="5" fill="#eab308" class="bar-anim bar-4"/>
+    <text x="772" y="214" text-anchor="end" class="lang-pct">5.79%</text>
   </g>
 
-  <!-- HTML: 3.80% -->
+  <!-- HTML: 3.31% -->
   <g class="row-5">
     <circle cx="34" cy="244" r="5" fill="#e34c26" class="dot-pulse"/>
     <text x="48" y="248" class="lang-name">HTML</text>
     <rect x="150" y="238" width="540" height="10" rx="5" fill="#1e293b"/>
-    <rect x="150" y="238" width="20.52" height="10" rx="5" fill="#3b82f6" class="bar-anim bar-5"/>
-    <text x="772" y="248" text-anchor="end" class="lang-pct">3.80%</text>
+    <rect x="150" y="238" width="17.87" height="10" rx="5" fill="#3b82f6" class="bar-anim bar-5"/>
+    <text x="772" y="248" text-anchor="end" class="lang-pct">3.31%</text>
   </g>
 </svg>
