@@ -14,13 +14,13 @@
   <!-- Top Arcade Scoreboard HUD -->
   <g transform="translate(52, 24)">
     <text x="0" y="12" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="12" font-weight="800" fill="#ef4444" letter-spacing="1">1UP</text>
-    <text x="38" y="12" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="13" font-weight="800" fill="#f8fafc" letter-spacing="1.5">066400</text>
+    <text x="38" y="12" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="13" font-weight="800" fill="#f8fafc" letter-spacing="1.5">066700</text>
 
     <text x="165" y="12" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="12" font-weight="800" fill="#facc15" letter-spacing="1">HIGH SCORE</text>
-    <text x="260" y="12" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="13" font-weight="800" fill="#f8fafc" letter-spacing="1.5">099600</text>
+    <text x="260" y="12" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="13" font-weight="800" fill="#f8fafc" letter-spacing="1.5">100050</text>
 
     <text x="455" y="12" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="12" font-weight="800" fill="#38bdf8" letter-spacing="1.2">
-      PAC-MAN // 664 COMMITS
+      PAC-MAN // 667 COMMITS
     </text>
 
     <g transform="translate(715, 0)">
